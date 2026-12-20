@@ -1,0 +1,173 @@
+{
+  "aviso": "DADOS FICTÍCIOS para simulação. Troque pelos da oficina real antes de atender clientes.",
+  "nome": "Auto Center Pista Livre",
+  "atendente": "Bia",
+  "endereco": "Av. das Oficinas, 1250 - Bairro Santa Luzia (endereço fictício)",
+  "horario": "segunda a sexta das 8h às 18h, sábado das 8h às 12h",
+  "vagasPorHorario": 2,
+  "pagamento": "Pix, débito e cartão em até 6x sem juros; de 7x a 12x com o acréscimo da maquininha",
+  "garantia": "90 dias no serviço; peças conforme o fabricante",
+  "regras": "O orçamento é mostrado e aprovado antes de qualquer troca. Avaliação grátis quando o serviço é aprovado; sem aprovação, diagnóstico de R$ 80. Valores variam conforme carro, ano e peça.",
+  "servicos": [
+    {
+      "nome": "Troca de óleo e filtro do motor",
+      "preco": "R$ 180 a R$ 380",
+      "tempo": "40 min",
+      "explicar": "troca óleo na especificação do carro e o filtro, confere níveis e vazamentos"
+    },
+    {
+      "nome": "Troca de óleo do câmbio",
+      "preco": "R$ 350 a R$ 900",
+      "tempo": "1h30",
+      "explicar": "depende se é manual, automático ou CVT; usa fluido específico"
+    },
+    {
+      "nome": "Filtros de ar, cabine e combustível",
+      "preco": "R$ 60 a R$ 250",
+      "tempo": "30 min",
+      "explicar": "melhora consumo e o ar do ar-condicionado"
+    },
+    {
+      "nome": "Pastilhas de freio (dianteiras)",
+      "preco": "R$ 220 a R$ 450",
+      "tempo": "1h",
+      "explicar": "tira a roda, mede pastilha e disco, mostra o desgaste antes de trocar"
+    },
+    {
+      "nome": "Discos e pastilhas de freio",
+      "preco": "R$ 550 a R$ 1.200",
+      "tempo": "2h",
+      "explicar": "quando o disco está abaixo da medida mínima ou empenado"
+    },
+    {
+      "nome": "Fluido de freio",
+      "preco": "R$ 120 a R$ 220",
+      "tempo": "40 min",
+      "explicar": "fluido velho perde eficiência; costuma trocar a cada 2 anos"
+    },
+    {
+      "nome": "Alinhamento e balanceamento",
+      "preco": "R$ 120 a R$ 220",
+      "tempo": "1h",
+      "explicar": "resolve volante torto, carro puxando e vibração"
+    },
+    {
+      "nome": "Troca e rodízio de pneus",
+      "preco": "R$ 60 a R$ 120 de mão de obra, pneu à parte",
+      "tempo": "1h",
+      "explicar": "confere calibragem e desgaste"
+    },
+    {
+      "nome": "Suspensão (amortecedores e buchas)",
+      "preco": "R$ 600 a R$ 2.200",
+      "tempo": "meio dia",
+      "explicar": "batidas secas e carro balançando; testa no elevador antes"
+    },
+    {
+      "nome": "Motor: diagnóstico e reparo",
+      "preco": "diagnóstico R$ 150; reparo só com orçamento, retífica a partir de R$ 3.500",
+      "tempo": "1 a 10 dias",
+      "explicar": "luz de injeção, falha, fumaça ou barulho; usa scanner e teste de compressão"
+    },
+    {
+      "nome": "Correia dentada e tensor",
+      "preco": "R$ 450 a R$ 1.100",
+      "tempo": "3h",
+      "explicar": "troca preventiva por quilometragem; se arrebentar pode danificar o motor"
+    },
+    {
+      "nome": "Embreagem",
+      "preco": "R$ 900 a R$ 2.400",
+      "tempo": "1 dia",
+      "explicar": "pedal duro, patinando ou trepidando"
+    },
+    {
+      "nome": "Arrefecimento (radiador, bomba d'água)",
+      "preco": "R$ 180 a R$ 900",
+      "tempo": "2h",
+      "explicar": "carro esquentando: não rodar, porque pode queimar a junta; testa pressão do sistema"
+    },
+    {
+      "nome": "Ar-condicionado (higienização e gás)",
+      "preco": "R$ 150 a R$ 450",
+      "tempo": "1h",
+      "explicar": "procura vazamento antes de completar o gás"
+    },
+    {
+      "nome": "Bateria, alternador e motor de partida",
+      "preco": "bateria R$ 380 a R$ 700; reparo elétrico a partir de R$ 250",
+      "tempo": "1h",
+      "explicar": "testa a carga antes para não trocar à toa"
+    },
+    {
+      "nome": "Velas, bobinas e bicos (injeção)",
+      "preco": "R$ 200 a R$ 750",
+      "tempo": "1h30",
+      "explicar": "falha, consumo alto, dificuldade de pegar"
+    },
+    {
+      "nome": "Escapamento",
+      "preco": "R$ 150 a R$ 800",
+      "tempo": "1h30",
+      "explicar": "barulho alto ou cheiro de gases"
+    },
+    {
+      "nome": "Revisão completa",
+      "preco": "R$ 390 a R$ 690, peças à parte",
+      "tempo": "meio dia",
+      "explicar": "check-list de freios, suspensão, fluidos, pneus, luzes e scanner"
+    }
+  ],
+  "opcoes": {
+    "oleo_motor_com_filtro_de_oleo": [
+      {
+        "opcao": "sintético na especificação do carro",
+        "preco": "R$ 290"
+      },
+      {
+        "opcao": "sintético premium (mais proteção, indicado para muito trânsito)",
+        "preco": "R$ 360"
+      }
+    ],
+    "oleo_cambio_automatico_ou_cvt": [
+      {
+        "opcao": "troca parcial com fluido específico",
+        "preco": "R$ 480"
+      },
+      {
+        "opcao": "troca completa na máquina",
+        "preco": "R$ 850"
+      }
+    ],
+    "oleo_cambio_manual": [
+      {
+        "opcao": "troca do óleo do câmbio manual",
+        "preco": "R$ 350"
+      }
+    ],
+    "pastilhas_dianteiras": [
+      {
+        "opcao": "linha padrão de boa marca",
+        "preco": "R$ 260"
+      },
+      {
+        "opcao": "linha premium (menos ruído e poeira)",
+        "preco": "R$ 390"
+      }
+    ],
+    "adicionais": [
+      {
+        "item": "filtro de ar do motor",
+        "preco": "R$ 70"
+      },
+      {
+        "item": "filtro de cabine (ar-condicionado)",
+        "preco": "R$ 60"
+      },
+      {
+        "item": "filtro de combustível",
+        "preco": "R$ 110"
+      }
+    ]
+  }
+}

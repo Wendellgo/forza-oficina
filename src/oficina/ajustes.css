@@ -1,0 +1,12 @@
+.of-bia{display:grid;gap:14px}
+.of-bia .of-caixa{border:1px solid rgba(128,128,128,.22);border-radius:16px;padding:18px;overflow:auto}
+.of-bia h2{font-size:15px;margin:16px 0 8px}.of-bia .of-caixa>h2:first-child{margin-top:0}
+.of-bia button,.of-bia input{font:inherit;color:inherit;background:transparent;border:1px solid rgba(128,128,128,.35);border-radius:10px;padding:7px 11px;min-width:0}
+.of-bia button{cursor:pointer;margin-right:6px}
+.of-bia button.forte{background:var(--k153);border-color:var(--k153);color:var(--k25)}
+.of-bia label{display:grid;gap:3px;margin-bottom:8px;max-width:640px}
+.of-bia .of-linha{display:flex;gap:6px;margin-top:8px}.of-bia .of-linha input{flex:1}
+.of-bia input[type=number]{width:84px}
+.of-bia .of-mes{display:inline-block;margin:0 12px 8px 0}
+.of-bia table{border-collapse:collapse;width:100%}.of-bia td,.of-bia th{text-align:left;padding:7px;border-bottom:1px solid rgba(128,128,128,.18)}
+.of-bia .of-erro{color:var(--k154)}
